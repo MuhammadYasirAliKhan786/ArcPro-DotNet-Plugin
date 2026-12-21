@@ -1,0 +1,62 @@
+// {
+//   "version": "2.0.0",
+//   "tasks": [
+//     {
+//       "label": "build-debug-ProAppModule1",
+//       "type": "shell",
+//       "command": "dotnet",
+//       "args": [
+//         "build",
+//         "ProAppModule1/ProAppModule1.csproj",
+//         "-c",
+//         "Debug"
+//       ],
+//       "group": "build",
+//       "problemMatcher": "$msCompile"
+//     },
+//     {
+//       "label": "build-release-ProAppModule1",
+//       "type": "shell",
+//       "command": "dotnet",
+//       "args": [
+//         "build",
+//         "ProAppModule1/ProAppModule1.csproj",
+//         "-c",
+//         "Release"
+//       ],
+//       "group": {
+//         "kind": "build",
+//         "isDefault": true
+//       },
+//       "problemMatcher": "$msCompile"
+//     },
+//     {
+//       "label": "build-pro-addin",
+//       "type": "shell",
+//       "command": "& 'C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe' /t:Restore,Build /p:Configuration=Debug /p:Platform=x64",
+//       "group": {
+//         "kind": "build",
+//         "isDefault": true
+//       },
+//       "problemMatcher": "$msCompile"
+//     }
+// }
+
+//   ]
+// }
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-pro-addin",
+      "type": "shell",
+      "command": "& 'C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe' '${workspaceFolder}\\ProAppModule1\\ProAppModule1.csproj' /t:Restore,Build /p:Configuration=Debug /p:Platform=x64",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

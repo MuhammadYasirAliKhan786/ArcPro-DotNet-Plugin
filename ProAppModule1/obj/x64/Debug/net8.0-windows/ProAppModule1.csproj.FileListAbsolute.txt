@@ -1,0 +1,17 @@
+E:\ArcGIS-DotNet\ProAppModule1\bin\x64\Debug\net8.0-windows\ProAppModule1.deps.json
+E:\ArcGIS-DotNet\ProAppModule1\bin\x64\Debug\net8.0-windows\ProAppModule1.dll
+E:\ArcGIS-DotNet\ProAppModule1\bin\x64\Debug\net8.0-windows\ProAppModule1.pdb
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.csproj.AssemblyReference.cache
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.GeneratedMSBuildEditorConfig.editorconfig
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.AssemblyInfoInputs.cache
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.AssemblyInfo.cs
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.csproj.CoreCompileInputs.cache
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.dll
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\refint\ProAppModule1.dll
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.pdb
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ref\ProAppModule1.dll
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppMo.A81109C2.Up2Date
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1_MarkupCompile.cache
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ScannerDockpane.baml
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ScannerDockpane.g.cs
+E:\ArcGIS-DotNet\ProAppModule1\obj\x64\Debug\net8.0-windows\ProAppModule1.g.resources

@@ -1,0 +1,48 @@
+// {
+//   "version": "0.2.0",
+//   "configurations": [
+//     {
+//       "name": "Launch ArcGIS Pro (ProAppModule1 Addin Debug)",
+//       "type": "coreclr",
+//       "request": "launch",
+//       "program": "C:/Program Files/ArcGIS/Pro//bin/ArcGISPro.exe",
+//       "cwd": "C:/Program Files/ArcGIS/Pro//bin/",
+//       "stopAtEntry": false,
+//       "preLaunchTask": "build-debug-ProAppModule1"
+//     },
+//     {
+//       "name": "Launch ArcGIS Pro (ProAppModule1 Addin Release)",
+//       "type": "coreclr",
+//       "request": "launch",
+//       "program": "C:/Program Files/ArcGIS/Pro//bin/ArcGISPro.exe",
+//       "cwd": "C:/Program Files/ArcGIS/Pro//bin/",
+//       "stopAtEntry": false,
+//       "preLaunchTask": "build-release-ProAppModule1"
+//     },
+//     {
+//       "name": "Debug ArcGIS Pro 3.5",
+//       "type": "coreclr",
+//       "request": "launch",
+//       "preLaunchTask": "build-pro-addin",
+//       "program": "C:\\Program Files\\ArcGIS\\Pro\\bin\\ArcGISPro.exe",
+//       "args": [],
+//       "cwd": "C:\\Program Files\\ArcGIS\\Pro\\bin",
+//       "stopAtEntry": false
+//     }
+//   ]
+// }
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug ArcGIS Pro 3.5",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-pro-addin",
+      "program": "C:\\Program Files\\ArcGIS\\Pro\\bin\\ArcGISPro.exe",
+      "args": [],
+      "cwd": "C:\\Program Files\\ArcGIS\\Pro\\bin",
+      "stopAtEntry": false
+    }
+  ]
+}
